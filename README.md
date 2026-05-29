@@ -4,7 +4,7 @@
 
 基于：https://github.com/apache/rocketmq-dashboard 打包的java jar包
 
-使用方法：
+使用方法：由于github大文件限制，拆成多卷压缩，请先将zip解压出jar包
 
 1. 修改目录下 application.yml 文件中 rocketmq.config.namesrvAddrs 配置为你的 rocketmq namesrvAddrs
 
@@ -23,7 +23,7 @@ rocketmq:
 
 
 ## Usage Instructions
-
+Due to the large file size limit on GitHub, the files have been split into multiple volumes for compression. Please first extract the zip file to obtain the jar package.
 This is the Java JAR package built from the official open-source project:
 
 https://github.com/apache/rocketmq-dashboard
